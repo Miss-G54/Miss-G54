@@ -1,14 +1,15 @@
 ### Hi, I'm Gema (`Miss-G54`)
 
-Systems architect & toolmaker focused on keeping AI coding workflows fast, deterministic, and economical.
+Systems architect & security toolmaker focused on keeping local AI runtimes verifiable, self-contained, and token-efficient.
 
 #### Focus areas
-- **AST-first context slicing** — give agents the exact interfaces and target symbols they need without flooding context windows.
-- **Local-first AI tooling** — lightweight, stdlib-first Python utilities built for real developer workflows and local inference setups.
-- **Verification & hygiene** — automated static guards, strict test harnesses, and leak-free delivery pipelines.
+- **Local AI supply-chain security** — zero-execution static inspection for `GGUF` / `Safetensors` weights, Jinja2 `chat_template` AST auditing, zero-egress behavioral canary sandboxes, weight/logit fingerprinting, and SPDX 3.0.1 AI Model SBOMs.
+- **AST-first context slicing** — give coding agents the exact interfaces and target symbols they need without flooding context windows.
+- **Verification & hygiene** — automated static guards, property-based Hypothesis fuzzing, strict test harnesses, and leak-free delivery pipelines.
 
-#### Projects
-- [`ast-context-slicer`](https://github.com/Miss-G54/ast-context-slicer) — zero-dependency Python AST & outline slicer that cuts token noise while preserving docstrings, type annotations, and full bodies for target symbols.
+#### Open-Source Projects
+- [`gguf-supply-chain-shield`](https://github.com/Miss-G54/gguf-supply-chain-shield) [![CI](https://github.com/Miss-G54/gguf-supply-chain-shield/actions/workflows/ci.yml/badge.svg)](https://github.com/Miss-G54/gguf-supply-chain-shield/actions/workflows/ci.yml) — three-layer, single-dependency (`jinja2`) security scanner, zero-egress Docker Aquarium canary probe, `T=0` logit fingerprinter, and SPDX 3.0.1 AI Model SBOM + SARIF 2.1.0 generator (`MIT` code + `CC0-1.0` open provenance dataset).
+- [`ast-context-slicer`](https://github.com/Miss-G54/ast-context-slicer) [![CI](https://github.com/Miss-G54/ast-context-slicer/actions/workflows/ci.yml/badge.svg)](https://github.com/Miss-G54/ast-context-slicer/actions/workflows/ci.yml) — zero-dependency Python AST & outline slicer that cuts token noise while preserving docstrings, type annotations, and full bodies for target symbols (`MIT`).
 
 #### Reach out
 - Email: `gemas54@keemail.me`
