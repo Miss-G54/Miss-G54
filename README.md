@@ -9,7 +9,7 @@ Systems architect & security toolmaker focused on keeping local AI runtimes veri
 
 #### Open-Source Projects
 - [`gguf-supply-chain-shield`](https://github.com/Miss-G54/gguf-supply-chain-shield) [![CI](https://github.com/Miss-G54/gguf-supply-chain-shield/actions/workflows/ci.yml/badge.svg)](https://github.com/Miss-G54/gguf-supply-chain-shield/actions/workflows/ci.yml) — three-layer, single-dependency (`jinja2`) security scanner, zero-egress Docker Aquarium canary probe, `T=0` logit fingerprinter, and SPDX 3.0.1 AI Model SBOM + SARIF 2.1.0 generator (`MIT` code + `CC0-1.0` open provenance dataset).
-- [`ast-context-slicer`](https://github.com/Miss-G54/ast-context-slicer) [![CI](https://github.com/Miss-G54/ast-context-slicer/actions/workflows/ci.yml/badge.svg)](https://github.com/Miss-G54/ast-context-slicer/actions/workflows/ci.yml) — zero-dependency Python AST & outline slicer that cuts token noise while preserving docstrings, type annotations, and full bodies for target symbols (`MIT`).
+- [`ast-context-slicer`](https://github.com/Miss-G54/ast-context-slicer) [![CI](https://github.com/Miss-G54/ast-context-slicer/actions/workflows/ci.yml/badge.svg)](https://github.com/Miss-G54/ast-context-slicer/actions/workflows/ci.yml) — zero-dependency Python AST & multi-language outline slicer (`v0.3.0`) supporting recursive directory traversal (`-g/--glob`), comment filtering, and full target extraction across Python, TS/JS, Kotlin, Rust, and Go (`MIT`).
 
 #### Reach out
 - Email: `gemas54@keemail.me`
